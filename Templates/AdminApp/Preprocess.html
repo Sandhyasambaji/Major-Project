@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta name="description" content="">
+	<meta name="author" content="">
+	<title>Project </title>
+	<!-- Bootstrap core CSS -->
+	<link href="{{url_for('static', filename='vendor/bootstrap/css/bootstrap.min.css')}}" rel="stylesheet">
+	<!-- Fontawesome CSS -->
+	<link href="{{url_for('static', filename='css/all.css')}}" rel="stylesheet">
+	<!-- Custom styles for this template -->
+	<link href="{{url_for('static', filename='css/style.css')}}" rel="stylesheet">
+</head>
+<body>
+	<!-- Navigation -->
+    <nav class="navbar fixed-top navbar-expand-lg navbar-dark bg-light top-nav fixed-top">
+        <div class="container">
+<!--            <a class="navbar-brand" href="index.html">-->
+<!--            <img src="images/logo.png" alt="logo" />-->
+<!--            </a>-->
+          <h4>Enhanced Crop
+ Quality and Weed Control</h4>
+            <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="fas fa-bars"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ml-auto">
+                  <li class="nav-item">
+                     <a class="nav-link " href="/home">Home</a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="/Upload">Load Dataset</a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link active" href="/Preprocessing">Data Preprocessing</a>
+                  </li>
+                    <li class="nav-item">
+                     <a class="nav-link" href="/GenerateML_Model">Generate ML_Model</a>
+                  </li>
+					 <li class="nav-item">
+                     <a class="nav-link" href="/GenerateDL_Model">Generate DL_Model</a>
+                  </li>
+					 </li>
+					 <li class="nav-item">
+                     <a class="nav-link" href="/UploadImage">Upload Image</a>
+                  </li>
+                     <li class="nav-item">
+                     <a class="nav-link" href="/Classify">Classify</a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="/">Logout</a>
+                  </li>
+               </ul>
+            </div>
+        </div>
+    </nav>
+	<!-- full Title -->
+	<div class="full-title">
+		<div class="container">
+			<!-- Page Heading/Breadcrumbs -->
+			<h1 class="mt-4 mb-3">Home
+				<small>Preprocess</small>
+			</h1>
+		</div>
+	</div>
+    <!-- Page Content -->
+    <div class="container">
+		<div class="breadcrumb-main">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item">
+					<a href="index.html">Home</a>
+				</li>
+				<li class="breadcrumb-item active"></li>
+			</ol>
+		</div>
+		<!-- About Content -->
+		<div class="about-main">
+			<div class="row">
+				<div class="col-lg-6">
+					 <div class="row">
+        <div class="col-lg-8 mb-4 contact-left">
+          <h3>welcome to PREPROCESS</h3>
+
+        </div>
+
+      </div>
+				</div>
+				<div class="col-lg-6">
+					 <h2>TRAINING IMAGES LENGHT::  {{train}}</h2>
+                    <h2>TESTING IMAGES LENGHT:: {{test}}</h2>
+
+				</div>
+			</div>
+			<!-- /.row -->
+		</div>
+
+
+
+		<!-- /.container -->
+	</div>
+
+    <!--footer starts from here-->
+    <footer class="footer">
+        <div class="container bottom_border">
+            <div class="row">
+               <div class="col-lg-3 col-md-6 col-sm-6 col">
+
+               </div>
+               <div class="col-lg-3 col-md-6 col-sm-6 col">
+
+					<!--headin5_amrc ends here-->
+
+				</div>
+				<div class="col-lg-3 col-md-6 col-sm-6">
+
+					<!--footer_ul_amrc ends here-->
+				</div>
+				<div class="col-lg-3 col-md-6 col-sm-6 ">
+
+					<!--headin5_amrc-->
+					<ul class="footer_ul_amrc">
+
+
+
+					</ul>
+					<!--footer_ul_amrc ends here-->
+				</div>
+			</div>
+		</div>
+        <div class="container">
+            <div class="footer-logo">
+<!--				<a href="#"><img src="images/footer-logo.png" alt="" /></a>-->
+			</div>
+            <!--foote_bottom_ul_amrc ends here-->
+           <p class="copyright text-center">All Rights Reserved. &copy; 2025-2026 <a href="#">Crop Quality and Weed Control</a>
+
+            </p>
+            <ul class="social_footer_ul">
+				<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+				<li><a href="#"><i class="fab fa-twitter"></i></a></li>
+				<li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+				<li><a href="#"><i class="fab fa-instagram"></i></a></li>
+            </ul>
+            <!--social_footer_ul ends here-->
+        </div>
+    </footer>
+
+<!-- Bootstrap core JavaScript -->
+<script src="{{url_for('static', filename='vendor/jquery/jquery.min.js')}}"></script>
+<script src="{{url_for('static', filename='vendor/bootstrap/js/bootstrap.bundle.min.js')}}"></script>
+</body>
+</html>
